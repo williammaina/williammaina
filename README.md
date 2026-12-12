@@ -3,7 +3,7 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&text=William%20Maina&fontSize=58&fontAlignY=38&color=0:09090f,100:7c3aed&fontColor=67e8f9&desc=Full-Stack%20Developer%20%E2%80%A2%20Python%20%E2%80%A2%20Flask%20%E2%80%A2%20React&descAlignY=58&descSize=18&animation=twinkling" alt="William Maina — Full-Stack Developer" />
+  
 </div>
 
 <div align="center">
