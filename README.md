@@ -1,72 +1,125 @@
 <div align="center">
 
-[![William Maina](https://avatars.githubusercontent.com/u/97882141?v=4)](https://github.com/williammaina)
+  <img src="https://github.com/williammaina.png?size=420" alt="William Maina" width="190" />
 
-# William Maina
+  <h1>William Maina</h1>
 
-**Full-stack developer** building practical, reliable web applications.
+  <h3>Full-Stack Developer · Python · Flask · React · SQL</h3>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=williammaina&color=blue&style=flat-square)](https://github.com/williammaina)
-[![GitHub followers](https://img.shields.io/github/followers/williammaina?style=flat-square&logo=github)](https://github.com/williammaina?tab=followers)
+  <p>I turn ideas into practical, reliable products with clean code and thoughtful design.</p>
+
+  [![GitHub followers](https://img.shields.io/github/followers/williammaina?style=for-the-badge&logo=github&logoColor=white&color=2563eb)](https://github.com/williammaina?tab=followers)
+  [![Profile Views](https://komarev.com/ghpvc/?username=williammaina&style=for-the-badge&color=2563eb)](https://github.com/williammaina)
+  [![Repositories](https://img.shields.io/badge/Repositories-53-2563eb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/williammaina?tab=repositories)
 
 </div>
 
+---
+
+## About me
+
 <table>
   <tr>
-    <td width="35%" valign="top">
+    <td width="55%" valign="top">
 
-### About
+I am a full-stack developer based in Kenya, building web applications that are useful, maintainable, and easy to use. I enjoy working across the stack—from designing REST APIs and databases to creating responsive interfaces.
 
-I build full-stack applications with Python, Flask, JavaScript, React, and SQL. I enjoy turning ideas into usable products and learning through real projects.
+- Backend development with Python and Flask
+- Interactive frontends with JavaScript and React
+- REST API design and SQL database workflows
+- Turning real-world problems into simple digital solutions
 
-- Full-stack web development
-- REST API design
-- Responsive interfaces
-- Database and backend workflows
+  </td>
+    <td width="45%" valign="top" align="center">
 
-[![Portfolio](https://img.shields.io/badge/View_my_projects-181717?style=for-the-badge&logo=github)](https://github.com/williammaina?tab=repositories)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1400&color=2563EB&center=true&vCenter=true&random=false&width=420&lines=Building+for+the+web;Python+%7C+Flask+%7C+React;APIs+%7C+Databases+%7C+UI)](https://github.com/williammaina)
 
-### Connect
+  </td>
+  </tr>
+</table>
 
-[![GitHub](https://img.shields.io/badge/GitHub-williammaina-181717?style=flat-square&logo=github)](https://github.com/williammaina)
+## Tech stack
+
+<p align="center">
+  <a href="https://python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
+  <a href="https://flask.palletsprojects.com"><img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
+  <a href="https://react.dev"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /></a>
+  <a href="https://www.postgresql.org"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /></a>
+  <a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+</p>
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### [GEMSPOT](https://github.com/williammaina/GEMSPOT)
+Discover places and events across Kenya—budgets, matatus, M-Pesa, maps, and night plans.
+
+**Python · Flask · Maps · M-Pesa**
 
     </td>
-    <td width="65%" valign="top">
+    <td width="50%" valign="top">
 
-### Hi there, I'm William 👋
+### [Workout Tracker API](https://github.com/williammaina/workout-tracker-api)
+A REST API for tracking workouts and fitness activity.
 
-I focus on creating applications that are clear, useful, and easy to maintain.
+**Python · Flask · SQL**
 
-### Tech stack
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
-[![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev)
-[![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
-[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com)
+### [Inventory Management](https://github.com/williammaina/Inventory-Management-System-)
+A Python REST API project for managing inventory and related operations.
 
-### Featured projects
+**Python · REST API · SQL**
 
-- [GEMSPOT](https://github.com/williammaina/GEMSPOT) — A place and event discovery experience for Kenya
-- [Task Manager](https://github.com/williammaina/task_manager) — A task management application
-- [Booked](https://github.com/williammaina/Booked) — A web application project
-- [Workout Tracker API](https://github.com/williammaina/workout-tracker-api) — A REST API for tracking workouts
+    </td>
+    <td width="50%" valign="top">
 
-### GitHub activity
+### [Student Course Registration](https://github.com/williammaina/student-course-registration)
+A course registration project focused on student records and enrollment workflows.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=williammaina&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true">
-  <img alt="William's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=williammaina&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=williammaina&theme=github-dark&hide_border=true">
-  <img alt="William's contribution streak" src="https://github-readme-streak-stats.herokuapp.com/?user=williammaina&theme=default&hide_border=true">
-</picture>
+**Python · SQL · Web**
 
     </td>
   </tr>
 </table>
+
+<div align="center">
+
+[![Explore all projects](https://img.shields.io/badge/Explore_all_projects-2563eb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/williammaina?tab=repositories)
+
+</div>
+
+## GitHub activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=williammaina&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github">
+  <img height="170" alt="William's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=williammaina&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=williammaina&layout=compact&theme=tokyonight&hide_border=true&langs_count=8">
+  <img height="170" alt="William's top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=williammaina&layout=compact&theme=transparent&hide_border=true&langs_count=8" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=williammaina&theme=tokyonight&hide_border=true">
+  <img alt="William's contribution streak" src="https://github-readme-streak-stats.herokuapp.com/?user=williammaina&theme=transparent&hide_border=true" />
+</picture>
+
+</div>
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-williammaina-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/williammaina)
+
+</div>
