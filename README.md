@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=William%20Maina&fontSize=58&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Systems%20Builder&descAlignY=58&descSize=18&color=0:09090f,50:2e1065,100:0891b2&fontColor=f8fafc&animation=twinkling" alt="William Maina — Full-Stack Developer" />
+<img src="./assets/banner.svg" alt="William Maina — Full-Stack Developer" />
 
 <br/>
 
@@ -39,7 +39,7 @@ WORKFLOW  ▸ Git · Testing · APIs · Iteration
   </td>
   <td width="38%" align="center" valign="middle">
 
-<img src="https://github.com/williammaina.png?size=360" width="210" alt="William Maina" />
+<img src="./assets/avatar.svg" width="210" alt="Pixel-art portrait of William Maina" />
 
 **<a href="https://www.google.com/maps/search/Nairobi,+Kenya">Nairobi, Kenya 🇰🇪</a>**
 
@@ -59,7 +59,50 @@ WORKFLOW  ▸ Git · Testing · APIs · Iteration
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,flask,js,react,html,css,postgres,mysql,git,github,vscode,linux&perline=6&theme=dark" alt="Python, Flask, JavaScript, React, HTML, CSS, PostgreSQL, MySQL, Git, GitHub, VS Code, and Linux" />
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png"><img width="28" alt="Backend" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png"></picture> Backend
+
+<img src="https://skillicons.dev/icons?i=python,flask&perline=2&theme=dark" alt="Python and Flask" />
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-09090f?style=for-the-badge&logo=flask&logoColor=67e8f9)
+![REST APIs](https://img.shields.io/badge/REST_APIs-7c3aed?style=for-the-badge&logo=fastapi&logoColor=white)
+
+  </td>
+    <td width="33%" valign="top" align="center">
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png"><img width="28" alt="Frontend" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png"></picture> Frontend
+
+<img src="https://skillicons.dev/icons?i=js,react,html,css&perline=4&theme=dark" alt="JavaScript, React, HTML, and CSS" />
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=09090f)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Responsive UI](https://img.shields.io/badge/Responsive_UI-0891b2?style=for-the-badge&logo=css&logoColor=white)
+
+  </td>
+    <td width="33%" valign="top" align="center">
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png"><img width="28" alt="Data and workflow" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png"></picture> Data & Workflow
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,git,github&perline=4&theme=dark" alt="PostgreSQL, MySQL, Git, and GitHub" />
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-09090f?style=for-the-badge&logo=linux&logoColor=FCC624)
+
+  </td>
+  </tr>
+</table>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2200&pause=600&color=A78BFA&center=true&vCenter=true&width=900&height=38&lines=Clean+APIs+%2B+thoughtful+interfaces+%2B+solid+data;Built+for+the+real+world%2C+not+just+the+demo;Turning+complexity+into+maintainable+systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2200&pause=600&color=7c3aed&center=true&vCenter=true&width=900&height=38&lines=Clean+APIs+%2B+thoughtful+interfaces+%2B+solid+data" alt="Technology philosophy" />
+</picture>
 
 </div>
 

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">William Maina - Full-Stack Developer</title>
+  <desc id="desc">A pixel-art sunset scene above a silhouetted forest with a developer introduction.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17122e"/>
+      <stop offset="0.52" stop-color="#9d3158"/>
+      <stop offset="1" stop-color="#ef9a61"/>
+    </linearGradient>
+    <linearGradient id="sunset" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd28a"/>
+      <stop offset="1" stop-color="#f06b78"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="420" fill="#090814"/>
+  <rect x="18" y="18" width="1164" height="384" rx="5" fill="url(#sky)" stroke="#4c4478" stroke-width="4"/>
+
+  <g fill="#efb6a9" opacity=".42">
+    <rect x="72" y="58" width="58" height="4"/>
+    <rect x="86" y="50" width="30" height="4"/>
+    <rect x="1025" y="72" width="78" height="4"/>
+    <rect x="1042" y="64" width="44" height="4"/>
+  </g>
+
+  <circle cx="908" cy="112" r="44" fill="#ffc38a" opacity=".25" filter="url(#glow)"/>
+  <circle cx="908" cy="112" r="25" fill="url(#sunset)"/>
+  <path d="M900 87h16v10h-16zm-10 15h36v10h-36zm-8 16h52v10h-52z" fill="#ffdcb2" opacity=".45"/>
+
+  <g fill="#32162f" opacity=".88">
+    <path d="M0 274h78v-18h26v-24h24v-34h20v34h24v24h28v18h72v-20h22v-30h28v-42h20v42h28v30h22v20h84v56H0z"/>
+    <path d="M760 274h54v-20h24v-30h22v-38h20v38h22v30h24v20h64v-18h24v-26h22v-34h18v34h22v26h24v18h90v66H760z"/>
+  </g>
+
+  <g fill="#24152d">
+    <path d="M126 402h-38l12-72h-22l28-58h-20l34-72 34 72h-20l28 58h-22l12 72z"/>
+    <path d="M302 402h-34l10-62h-18l24-50h-18l30-64 30 64h-18l24 50h-18l10 62z"/>
+    <path d="M798 402h-34l10-62h-18l24-50h-18l30-64 30 64h-18l24 50h-18l10 62z"/>
+    <path d="M1068 402h-38l12-72h-22l28-58h-20l34-72 34 72h-20l28 58h-22l12 72z"/>
+  </g>
+
+  <g fill="#ef9a61" opacity=".4">
+    <rect x="30" y="318" width="1140" height="5"/>
+    <rect x="78" y="338" width="1044" height="4"/>
+  </g>
+
+  <g fill="#f7efe9" font-family="'Courier New', monospace" text-anchor="middle">
+    <text x="600" y="166" font-size="38" font-weight="700" letter-spacing="3">Hi, I'm William</text>
+    <text x="600" y="220" font-size="24" font-weight="700" letter-spacing="2">A Full-Stack Developer in making</text>
+  </g>
+
+  <g transform="translate(542 264)">
+    <circle cx="58" cy="40" r="10" fill="#ffd29d" filter="url(#glow)"/>
+    <rect x="52" y="50" width="12" height="18" fill="#f8d7bc"/>
+    <rect x="38" y="68" width="40" height="46" fill="#1e2038"/>
+    <rect x="28" y="78" width="14" height="32" fill="#f8d7bc"/>
+    <rect x="74" y="78" width="14" height="32" fill="#f8d7bc"/>
+    <rect x="44" y="114" width="16" height="28" fill="#2e3151"/>
+    <rect x="60" y="114" width="16" height="28" fill="#2e3151"/>
+  </g>
+
+  <g fill="#4e1838">
+    <rect x="0" y="374" width="1200" height="46"/>
+  </g>
+  <g fill="#f7efe9" font-family="'Courier New', monospace" font-size="15" text-anchor="middle">
+    <rect x="385" y="347" width="430" height="34" rx="4" fill="#13152d" stroke="#a78bfa" stroke-width="2"/>
+    <text x="600" y="369" fill="#67e8f9" font-weight="700">Python · Flask · JavaScript · React</text>
+  </g>
+</svg>
